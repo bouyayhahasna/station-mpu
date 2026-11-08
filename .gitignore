@@ -6,3 +6,4 @@ modules.order
 hello
 .*.cmd
 .tmp_versions/
+*.dtbo
