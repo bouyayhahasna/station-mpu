@@ -4,3 +4,5 @@
 Module.symvers
 modules.order
 hello
+.*.cmd
+.tmp_versions/

@@ -1,4 +1,4 @@
-obj-m += hello_mod.o
+obj-m += mpu6050_driver.o
 BR := $(HOME)/projet/buildroot-2025.02.14/output
 KDIR := $(shell ls -d $(BR)/build/linux-* | grep -v headers | head -1)
 
